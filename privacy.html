@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — UpZe</title>
+<meta name="description" content="Privacy Policy for UpZe, a free open-source Android music player. Local data storage and optional Google Drive backup using only the hidden drive.appdata folder.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #070b16; color: #e8eefc; line-height: 1.65; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 36px; letter-spacing: -.5px; margin-bottom: 10px; }
+  h2 { font-size: 21px; margin: 34px 0 10px; }
+  p, li { color: #c6d4f2; margin-bottom: 12px; }
+  ul { padding-left: 22px; }
+  a { color: #7aa7ff; }
+  code { background: #0d1526; border: 1px solid #1b2a4a; border-radius: 6px; padding: 1px 6px; font-size: 14px; word-break: break-all; }
+  .meta { color: #8fa3cc; margin-bottom: 8px; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid #1b2a4a; color: #8fa3cc; font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Privacy Policy — UpZe</h1>
+  <p class="meta"><b>Effective Date:</b> November 24, 2026</p>
+  <p class="meta"><b>Developer:</b> Ravi Jangra (<code>kulana121-bit</code>)</p>
+  <p>UpZe is a free, open-source music player for Android licensed under GPL-3.0.</p>
+
+  <h2>1. Data Stored Locally</h2>
+  <p>Your playlists, liked songs, playback history, EQ settings, and preferences are stored locally on your device. UpZe does not operate any central user-tracking servers or sell any personal data.</p>
+
+  <h2>2. Google Drive Backup (<code>drive.appdata</code>)</h2>
+  <p>If you choose to connect your Google account in <b>Settings → Backup &amp; restore</b>:</p>
+  <ul>
+    <li>UpZe requests access <b>only</b> to the hidden, app-specific <code>https://www.googleapis.com/auth/drive.appdata</code> folder.</li>
+    <li>UpZe <b>cannot</b> view, read, modify, or delete any other files or folders in your Google Drive.</li>
+    <li>Your backup file (<code>upze-backup.json</code>) is uploaded directly from your device to your own Google Drive <code>appDataFolder</code> over HTTPS and is used solely to back up and restore your UpZe library and settings.</li>
+    <li>Optional account sign-ins (YouTube Music / Spotify) are only included if you explicitly enable <b>"Include sign-ins"</b> and protect them with a password you choose (encrypted locally before upload).</li>
+    <li>You can disconnect your Google account and stop scheduled backups at any time from <b>Settings → Backup &amp; restore → Disconnect Google Drive</b>.</li>
+  </ul>
+
+  <h2>3. Third-Party Services</h2>
+  <p>When streaming audio, lyrics, or using Listen Together, UpZe communicates directly with the services you choose to enable (such as YouTube Music, JioSaavn, LRCLIB, or the ntfy.sh relay for Listen Together).</p>
+
+  <h2>4. Contact</h2>
+  <p>For questions or privacy requests, open an issue on <a href="https://github.com/kulana121-bit/UpZe-music">GitHub</a> or contact <code>@jus7_rv</code>.</p>
+
+  <footer>
+    <a href="index.html">UpZe Home</a>
+    <a href="https://github.com/kulana121-bit/UpZe-music">GitHub</a>
+    <a href="https://github.com/kulana121-bit/UpZe-music/issues">Contact / Support</a>
+  </footer>
+</div>
+</body>
+</html>
